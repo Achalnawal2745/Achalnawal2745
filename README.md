@@ -108,7 +108,7 @@ I'm a Computer Engineering student at **Thapar Institute of Engineering and Tech
 ### 🌹 Rose
 *Hands-free voice & screen AI copilot for Windows*
 
-`Node.js` `Voice` `Screen understanding` `Ollama / Gemini / OpenAI` `Hindi · English · Hinglish`
+`Electron` `Node.js` `Rust` `Windows UI Automation` `Ollama / Gemini / OpenAI` `Hindi · English · Hinglish`
 
 Speak or type in Hindi, English or Hinglish and Rose sees your screen, moves its own pointer and completes the task. Free, MIT licensed, with a bring-your-own-AI model.
 
@@ -116,6 +116,7 @@ Speak or type in Hindi, English or Hinglish and Rose sees your screen, moves its
 <summary>See more</summary>
 <br>
 
+- Electron app plus a Rust helper (`rose-win`) for Windows UI Automation, GPU screen capture and an input guard.
 - Offline commands (scroll, tile windows, click by number) run locally with zero AI calls.
 - Try: *"open YouTube, GitHub and Maps side by side"*, *"split my screen in quarters"*, *"show numbers"* then *"click 7"*.
 - Speech and replies in 186 languages; **Esc** stops everything instantly.
@@ -292,6 +293,8 @@ Five-gesture recognition system (draw, erase, clear, resize brush, cursor mode) 
 <img src="https://img.shields.io/badge/FastAPI-00ff9f?style=for-the-badge&logo=fastapi&logoColor=black" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Flask-b44fff?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
 <img src="https://img.shields.io/badge/Node.js-00eaff?style=for-the-badge&logo=node.js&logoColor=black" alt="Node.js" />
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 <img src="https://img.shields.io/badge/PostgreSQL-ff2d78?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/MySQL-b44fff?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 <img src="https://img.shields.io/badge/ChromaDB-00ff9f?style=for-the-badge&logo=databricks&logoColor=black" alt="ChromaDB" />
