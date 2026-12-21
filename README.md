@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:002244,60:0066cc,100:00e5ff&height=200&section=header&text=Achal%20Nawal&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20%40%20Thapar%20%7C%20AI-Based%20Web%20Apps&descAlignY=55&descAlign=50&descColor=c9d1d9&descSize=16&stroke=00e5ff&strokeWidth=2" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=Hello%2C+myself+Achal+%F0%9F%91%8B;Software+Development+Engineer+(SDE)+%F0%9F%92%BB;GenAI+Systems+Architect+%F0%9F%A4%96;Building+RAG+%26+Agentic+Pipelines+%F0%9F%9A%80;Real-Time+Multimodal+AI+Engineer+%E2%9A%A1;Creator+of+Rose+%F0%9F%8C%B9" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=Hello%2C+myself+Achal+%F0%9F%91%8B;Software+Development+Engineer+(SDE)+%F0%9F%92%BB;GenAI+Systems+Architect+%F0%9F%A4%96;Building+RAG+%26+Agentic+Pipelines+%F0%9F%9A%80;Real-Time+Multimodal+AI+Engineer+%E2%9A%A1;Cybersecurity+%26+Threat+Detection+%F0%9F%9B%A1;Creator+of+Rose+%F0%9F%8C%B9" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -48,6 +48,8 @@
 
 I'm a Computer Engineering student at **Thapar Institute of Engineering and Technology**, Patiala 🇮🇳, working between **Software Development Engineering** and **production GenAI systems**: asynchronous pipelines, agentic workflows, RAG architectures and low-latency backends.
 
+Alongside that, I work in **cybersecurity**: security automation and AI-enabled threat detection. I've built SOC investigation pipelines, MITRE ATT&CK-mapped detection systems, vulnerability-analysis tools, honeypots and adversarially robust ML systems.
+
 👉 Case studies, live demos and an interactive terminal walkthrough live on my portfolio: **[achalnawal2745.github.io/achal-portfolio](https://achalnawal2745.github.io/achal-portfolio/)**
 
 ### ⚡ Quick Facts
@@ -59,7 +61,42 @@ I'm a Computer Engineering student at **Thapar Institute of Engineering and Tech
 | 🧑‍🏫 **Open source** | Mentor, GirlScript Summer of Code (GSSoC) 2025 |
 | 🎓 **Education** | B.E. Computer Engineering, Thapar Institute (CGPA 8.6/10) |
 | 🌹 **Shipping now** | [Rose](https://achalnawal2745.github.io/rose-site/), a free, open-source voice and screen AI copilot for Windows |
-| 🟢 **Status** | Open for SDE / GenAI Systems roles |
+| 🛡️ **Cybersecurity** | Threat detection, SOC automation, AppSec, honeypots and AI-system security |
+| 📚 **Coursework** | Computer & Network Security, Computer Networks, Operating Systems, DBMS, DSA |
+| 📄 **Resumes** | [SDE / AI and Cybersecurity versions on my portfolio ↗](https://achalnawal2745.github.io/achal-portfolio/#resume) |
+| 🟢 **Status** | Open for SDE / AI / Cybersecurity roles |
+
+### 🛡️ Cybersecurity Work
+
+<table>
+<tr><th>Area</th><th>What I've built</th></tr>
+<tr><td>🔍 <b>SOC & threat detection</b></td><td><a href="https://github.com/Achalnawal2745/aegislog-ai"><b>AegisLog AI</b></a>: Isolation Forest + temporal entity-graph correlation across 6 attack motifs, mapped to MITRE ATT&CK with evidence-backed reports</td></tr>
+<tr><td>🧰 <b>Application security</b></td><td><a href="https://github.com/Achalnawal2745/patchforge-ai"><b>PatchForge AI</b></a>: 4-agent pipeline that audits code for OWASP/CWE flaws, patches it and stages a PR</td></tr>
+<tr><td>🍯 <b>Deception & detection</b></td><td><a href="https://github.com/Achalnawal2745/honeypot-site"><b>SentinelWatch</b></a>: multi-layered honeypot with decoy portals and APIs, probe detection and a live intrusion dashboard</td></tr>
+<tr><td>🧪 <b>Adversarial ML</b></td><td><a href="https://openaccess.thecvf.com/content/CVPR2026W/PPMisDet/papers/Singh_Adv-HAMMER_Adversarially_Robust_Multimodal_Fake_Detection_with_Perturbation-Aware_Training_CVPRW_2026_paper.pdf"><b>Adv-HAMMER</b></a>: adversarial training for a multimodal deepfake detector, accepted at PP-MisDet @ CVPR 2026</td></tr>
+<tr><td>🔐 <b>AI-system security</b></td><td>Prompt-injection guardrails and log sanitization before LLM exposure (AegisLog AI, <a href="https://github.com/Achalnawal2745/titan2.0">TITAN 2.0</a>)</td></tr>
+</table>
+
+<details>
+<summary><b>🧰 Security toolbox (click to expand)</b></summary>
+<br>
+
+- **Frameworks & standards:** MITRE ATT&CK mapping, OWASP Top 10, CWE
+- **Detection & response:** threat detection and SOC automation, anomaly detection (Isolation Forest), honeypots and deception systems, vulnerability scanning
+- **AppSec:** AST-based static application security testing (SAST), prompt-injection and LLM guardrails, cryptographic integrity (HMAC, SHA-256)
+- **Networking & access:** TCP/IP, DNS, HTTP/HTTPS, TLS, firewalls, authentication and authorization
+
+</details>
+
+<details>
+<summary><b>🎓 Security learning</b></summary>
+<br>
+
+- Introduction to Cybersecurity, Cisco Networking Academy
+- Coursework: Computer & Network Security, Computer Networks, Operating Systems, Database Management Systems
+- Research: AI/ML & Cybersecurity Research Intern at the University of Queensland (Jul to Dec 2025)
+
+</details>
 
 ---
 
@@ -244,6 +281,52 @@ Five-gesture recognition system (draw, erase, clear, resize brush, cursor mode) 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔍 AegisLog AI
+*AI-assisted SOC threat detection & incident investigation*
+
+`Python` `Isolation Forest` `NetworkX` `MITRE ATT&CK` `RAG` `TF-IDF`
+
+An end-to-end SOC pipeline that ingests audit logs, detects anomalous behavior, correlates security events, maps incidents to MITRE ATT&CK techniques, assigns risk scores and generates evidence-backed investigation reports.
+
+<details>
+<summary>See more</summary>
+<br>
+
+- Isolation Forest over 29 causal, per-user behavioral features, combined with a temporal entity-graph correlation engine matching 6 attack motifs: brute-force takeover, impossible travel, lateral movement, staged exfiltration and more.
+- Retrieval-augmented investigation module with a citation-verification gate that discards any unverified claim.
+- Hardened against prompt injection by sanitizing hostile log content before any LLM exposure.
+
+</details>
+
+**[GitHub ↗](https://github.com/Achalnawal2745/aegislog-ai)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🍯 SentinelWatch
+*Deception-based security honeypot*
+
+`Python` `Flask` `HTML` `CSS` `Threat Detection` `Security Logging`
+
+A multi-layered honeypot that lures attackers into decoy resources, detects reconnaissance and intrusion attempts, and visualizes them live.
+
+<details>
+<summary>See more</summary>
+<br>
+
+- Fake corporate login portal, decoy admin APIs and restricted file routes.
+- Automated probe detection for reconnaissance patterns (admin-path scans, `.env` access) scored LOW / MEDIUM / HIGH / CRITICAL.
+- Real-time monitoring dashboard of intrusion attempts and source IPs, with forensic tracking of every decoy interaction.
+
+</details>
+
+**[GitHub ↗](https://github.com/Achalnawal2745/honeypot-site)**
+
+</td>
+</tr>
 </table>
 
 <div align="center">
@@ -287,6 +370,16 @@ Five-gesture recognition system (draw, erase, clear, resize brush, cursor mode) 
 <img src="https://img.shields.io/badge/Azure%20Document%20Intelligence-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Document Intelligence" />
 <img src="https://img.shields.io/badge/Azure%20Service%20Bus-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Service Bus" />
 <img src="https://img.shields.io/badge/Google%20Gemini%20API-b44fff?style=for-the-badge&logo=google&logoColor=white" alt="Gemini API" />
+
+### 🛡️ Cybersecurity & Security Tooling
+<br/>
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-ff2d78?style=for-the-badge" alt="MITRE ATT&CK" />
+<img src="https://img.shields.io/badge/OWASP_Top_10_%2F_CWE-00eaff?style=for-the-badge&logo=owasp&logoColor=black" alt="OWASP Top 10 / CWE" />
+<img src="https://img.shields.io/badge/Threat_Detection_%26_SOC_Automation-b44fff?style=for-the-badge" alt="Threat Detection and SOC Automation" />
+<img src="https://img.shields.io/badge/Honeypots_%26_Deception-ff2d78?style=for-the-badge" alt="Honeypots and Deception" />
+<img src="https://img.shields.io/badge/Anomaly_Detection-00ff9f?style=for-the-badge&logoColor=black" alt="Anomaly Detection" />
+<img src="https://img.shields.io/badge/Prompt--Injection_Guardrails-b44fff?style=for-the-badge" alt="Prompt-Injection Guardrails" />
+<img src="https://img.shields.io/badge/TCP%2FIP_%C2%B7_DNS_%C2%B7_TLS_%C2%B7_Firewalls-00eaff?style=for-the-badge&logoColor=black" alt="Networking fundamentals" />
 
 ### ⚙️ Backend & Databases
 <br/>
